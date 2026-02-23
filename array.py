@@ -4,7 +4,6 @@ print("Enter elements:")
 
 for i in range(n):
     arr.append(int(input()))
-
-print("Array (main):")
+print("Array:")
 for x in arr:
     print(x, end=" ")
